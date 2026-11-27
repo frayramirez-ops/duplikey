@@ -1,0 +1,22 @@
+{
+  "status": "pendiente_de_validacion",
+  "numero": "009",
+  "id": "r1250gs-adventure-keyless-nextgen-evolution",
+  "titulo_provisional": "BMW R1250GS Adventure · Keyless NextGen Evolution",
+  "servicio": "Programación de nuevo control compatible Keyless HUF 8A y corte de llave de emergencia",
+  "modelo": "BMW R1250GS Adventure",
+  "anio": null,
+  "ubicacion": null,
+  "modalidad": null,
+  "situacion": "Pendiente de confirmar el motivo de solicitud del cliente y condición inicial",
+  "intervencion": "El video muestra programación, corte computarizado y validación mecánica; pendiente de confirmar las comprobaciones funcionales exactas",
+  "resultado": "Pendiente de confirmación documental",
+  "tiempo": null,
+  "prueba": "Pendiente de confirmar proximidad, función pasiva y demás comprobaciones efectuadas",
+  "video_completo": "EVOLUCION2_MUSICA_TIMELINE.mp4",
+  "video_presentacion": "promo_KEYLESS_UPGRADE_META_FEED_4x5.mp4",
+  "youtube_id_completo": null,
+  "youtube_id_presentacion": null,
+  "publicar_en_carrusel": false,
+  "notas": "No añadir a assets/casos-reales.js ni indexar ficha individual hasta confirmar datos y URLs del video."
+}
