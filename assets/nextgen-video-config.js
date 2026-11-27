@@ -1,8 +1,8 @@
-/* Keyless NextGen Evolution · videos verificados por ID de YouTube
-   Añadir únicamente IDs de 11 caracteres obtenidos de URLs oficiales.
-   Sin ID, el reproductor correspondiente permanece oculto.
-   No usar la playlist general del canal como sustituto de un video individual. */
+/* Keyless NextGen Evolution · videos oficiales proporcionados por DUPLIKEY MX.
+   Caso completo: https://youtube.com/shorts/DFkvXBweXi8
+   Presentación: https://youtube.com/shorts/RjyyVFwBuqM
+   Estos IDs se usan para reproducción individual, sin playlist. */
 window.DUPLIKEY_NEXTGEN_VIDEO = {
-  promoVideoId: "",
-  caseVideoId: ""
+  promoVideoId: "RjyyVFwBuqM",
+  caseVideoId: "DFkvXBweXi8"
 };
