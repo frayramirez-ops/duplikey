@@ -1,5 +1,5 @@
 {
-  "status": "pendiente_de_validacion",
+  "status": "expediente_preparado_pendiente_de_datos_del_cliente",
   "numero": "009",
   "id": "r1250gs-adventure-keyless-nextgen-evolution",
   "titulo_provisional": "BMW R1250GS Adventure · Keyless NextGen Evolution",
@@ -15,8 +15,12 @@
   "prueba": "Pendiente de confirmar proximidad, función pasiva y demás comprobaciones efectuadas",
   "video_completo": "EVOLUCION2_MUSICA_TIMELINE.mp4",
   "video_presentacion": "promo_KEYLESS_UPGRADE_META_FEED_4x5.mp4",
-  "youtube_id_completo": null,
-  "youtube_id_presentacion": null,
+  "youtube_id_completo": "DFkvXBweXi8",
+  "youtube_id_presentacion": "RjyyVFwBuqM",
   "publicar_en_carrusel": false,
-  "notas": "No añadir a assets/casos-reales.js ni indexar ficha individual hasta confirmar datos y URLs del video."
+  "notas": "Portadas y videos integrados a la subpágina NextGen en desarrollo. La ficha 009 permanece fuera del carrusel hasta confirmar año, ciudad, modalidad, condición inicial, pruebas verificadas y resultado. No crear página SEO individual con datos incompletos.",
+  "youtube_url_completo": "https://youtube.com/shorts/DFkvXBweXi8",
+  "youtube_url_presentacion": "https://youtube.com/shorts/RjyyVFwBuqM",
+  "poster_caso": "/assets/nextgen-009-caso-poster.webp",
+  "poster_presentacion": "/assets/nextgen-009-promo-poster.webp"
 }
